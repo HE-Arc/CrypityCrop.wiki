@@ -18,7 +18,7 @@
         | **user_vault_id** |  X  |   int   |  5   |  X  |     |   X    |    X     |         |
         |    **user_id**    |     |   int   |  5   |     |  X  |        |    X     |         |
         |   **vault_id**    |     |   int   |  5   |     |  X  |        |    X     |         |
-        |  **vault_keys**   |     | varchar | 255  |     |     |        |    X     |         |
+        |  **vault_key**   |     | varchar | 255  |     |     |        |    X     |         |
         
     - **Vaults**
         | field name | PK  |  type   | size | AI  | FK  | Unique | NOT NULL | Default | 
